@@ -14,9 +14,9 @@ export default function Home() {
       <ThreeScene />
       <Hero />
       <ProjectMatrix />
+        <Certificates />
       <InternshipTimeline />
       <SkillSet />
-      <Certificates />
       <Contributions />
       <Contact />
       <Footer />

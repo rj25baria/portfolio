@@ -22,10 +22,10 @@ export default function Contributions() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <h2 className="text-4xl md:text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-600 mb-4 tracking-tighter">
+          <h2 className="text-5xl md:text-7xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-600 mb-4 tracking-tighter">
             CODE & CONTRIBUTIONS
           </h2>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+          <p className="text-gray-400 text-xl max-w-2xl mx-auto">
             A snapshot of my dedication to open-source and continuous development.
           </p>
         </motion.div>
@@ -59,7 +59,7 @@ export default function Contributions() {
                     <Code size={20} className="text-purple-400" />
                     <span className="font-semibold text-white">{repo.name}</span>
                   </div>
-                  <div className="flex items-center gap-6 text-sm">
+                  <div className="flex items-center gap-6 text-base">
                     <div className="flex items-center gap-2 text-gray-400">
                       <Star size={16} />
                       <span>{repo.stars}</span>
@@ -79,7 +79,7 @@ export default function Contributions() {
           href="https://github.com/rj25baria"
           target="_blank"
           whileHover={{ scale: 1.05 }}
-          className="mt-12 inline-block px-8 py-4 bg-gradient-to-r from-purple-600 to-cyan-500 rounded-full text-white font-bold text-lg shadow-[0_0_20px_rgba(189,0,255,0.4)] transition-all"
+          className="mt-12 inline-block px-8 py-4 bg-gradient-to-r from-purple-600 to-cyan-500 rounded-full text-white font-bold text-xl shadow-[0_0_20px_rgba(189,0,255,0.4)] transition-all"
         >
           <div className="flex items-center gap-3">
             <Github />

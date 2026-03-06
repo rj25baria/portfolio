@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 import Link from "next/link";
 import Magnetic from "./Magnetic";
+import ResumeDownloadButton from "./ResumeDownloadButton";
 
 export default function Hero() {
   return (
@@ -16,7 +17,7 @@ export default function Hero() {
         transition={{ duration: 1, delay: 0.5 }}
         className="z-20"
       >
-        <h1 className="text-5xl md:text-8xl font-bold mb-4 tracking-tighter">
+        <h1 className="text-8xl md:text-9xl font-bold mb-6 tracking-tighter">
           <span className="bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-purple-600 animate-gradient-x">
             RANJAN BARIA
           </span>
@@ -26,7 +27,7 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.8 }}
-          className="text-xl md:text-2xl text-gray-300 mb-8 font-light tracking-wide"
+          className="text-2xl md:text-4xl text-gray-300 mb-10 font-light tracking-wider"
         >
           Frontend Developer <span className="text-cyan-400">|</span> React & Next.js Engineer <span className="text-purple-500">|</span> AI Enthusiast
         </motion.p>
@@ -40,20 +41,14 @@ export default function Hero() {
           <Magnetic>
             <Link 
               href="#projects"
-              className="px-8 py-3 rounded-full bg-transparent border border-cyan-400 text-cyan-400 hover:bg-cyan-400/10 hover:shadow-[0_0_20px_rgba(0,243,255,0.5)] transition-all duration-300 uppercase tracking-widest text-sm font-semibold backdrop-blur-sm block"
+              className="px-8 py-3 rounded-full bg-transparent border border-cyan-400 text-cyan-400 hover:bg-cyan-400/10 hover:shadow-[0_0_20px_rgba(0,243,255,0.5)] transition-all duration-300 uppercase tracking-widest text-lg font-semibold backdrop-blur-sm block"
             >
               Explore Projects
             </Link>
           </Magnetic>
           
           <Magnetic>
-            <a 
-              href="/Resume_24_02_2026_10_35_42_am.pdf" 
-              target="_blank"
-              className="px-8 py-3 rounded-full bg-purple-600 text-white hover:bg-purple-700 hover:shadow-[0_0_20px_rgba(189,0,255,0.5)] transition-all duration-300 uppercase tracking-widest text-sm font-semibold block"
-            >
-              Download Resume
-            </a>
+            <ResumeDownloadButton isPrimary />
           </Magnetic>
         </motion.div>
 

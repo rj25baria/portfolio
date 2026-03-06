@@ -20,7 +20,7 @@ export const projects: Project[] = [
     github: "https://github.com/rj25baria/mr.pathfindergit.git",
     status: "Live",
     category: "Hackathon",
-    image: "/project-pathfinder.jpg"
+    image: "/mr.pathfinder.png" 
   },
   {
     id: 2,
@@ -31,39 +31,39 @@ export const projects: Project[] = [
     github: "https://github.com/rj25baria/coursera_clone1.git",
     status: "Live",
     category: "Internship",
-    image: "/project-coursera.jpg"
+    image: "/coursera.png"
   },
   {
     id: 3,
     title: "Educator AI Chatbot",
     description: "An AI-powered interactive learning assistant with quiz generation, voice input, and real-time feedback developed during Intel Unnati training.",
     technologies: ["HTML", "CSS", "Python", "MySQL", "AI"],
-    link: "https://github.com/rj25baria/Educator_AI",
+    link: "https://githubbox.com/rj25baria/Educator_AI",
     github: "https://github.com/rj25baria/Educator_AI.git",
     status: "Production",
     category: "AI Project",
-    image: "/project-educator.jpg"
+    image: "/ai_chatbot.png"
   },
   {
     id: 4,
     title: "Artistic Creation E-commerce",
     description: "A modern, responsive handicraft e-commerce website showcasing artisan products with a premium UI/UX design.",
     technologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "UI/UX"],
-    link: "https://github.com/rj25baria/artistic_creation",
+    link: "https://githubbox.com/rj25baria/artistic_creation",
     github: "https://github.com/rj25baria/artistic_creation.git",
     status: "In Progress",
     category: "E-commerce",
-    image: "/project-artistic.jpg"
+    image: "/artistic_creation.png"
   },
   {
     id: 5,
     title: "Web-Based Music Player",
     description: "A fully functional audio streaming interface with play/pause, next/previous, and volume control capabilities.",
     technologies: ["HTML", "CSS", "JavaScript"],
-    link: "https://github.com/rj25baria/",
-    github: "https://github.com/rj25baria/",
+    link: "https://githubbox.com/rj25baria/music_player1",
+    github: "https://github.com/rj25baria/music_player1",
     status: "Live",
     category: "Web App",
-    image: "/project-music.jpg"
+    image: "/music player.png"
   }
 ];

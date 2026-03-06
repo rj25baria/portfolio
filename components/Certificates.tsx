@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { certificates } from "@/data/certificates";
 import { ExternalLink } from "lucide-react";
+import Image from "next/image";
 
 export default function Certificates() {
   return (
@@ -13,10 +14,10 @@ export default function Certificates() {
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
-        className="text-center mb-16 z-10"
+        className="text-center mb-20 z-10"
       >
-        <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-          CERTIFICATIONS
+        <h2 className="text-5xl md:text-6xl font-bold text-white mb-4 tracking-tighter">
+          ACHIEVEMENTS & CERTIFICATIONS
         </h2>
         <div className="h-1 w-24 bg-gradient-to-r from-cyan-400 to-purple-600 mx-auto rounded-full" />
       </motion.div>
@@ -40,26 +41,35 @@ export default function Certificates() {
             
             <div className="relative z-10 flex flex-col h-full justify-between">
                 <div>
-                    <div className="h-40 bg-gray-800 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
-                        {/* Placeholder for Certificate Image */}
-                        <span className="text-gray-500 text-sm">{cert.title} Preview</span>
+                    <div className="h-40 bg-gray-800 rounded-lg mb-4 flex items-center justify-center overflow-hidden relative">
+                        <Image 
+                          src={cert.image} 
+                          alt={cert.title}
+                          fill
+                          className="object-cover"
+                          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        />
                     </div>
                     
-                    <h3 className="text-xl font-bold text-white mb-1 group-hover:text-cyan-400 transition-colors">
+                    <h3 className="text-2xl font-bold text-white mb-1 group-hover:text-cyan-400 transition-colors">
                         {cert.title}
                     </h3>
-                    <p className="text-purple-400 text-sm font-medium mb-4">
+                    <p className="text-purple-400 text-base font-medium mb-2">
                         {cert.organization}
                     </p>
-                    <p className="text-gray-400 text-xs mb-6">
+                    <p className="text-gray-400 text-sm mb-4">
                         Issued: {cert.date}
+                    </p>
+                    <p className="text-gray-300 text-base mb-6">
+                        {cert.description}
                     </p>
                 </div>
                 
                 <a 
                     href={cert.link}
                     target="_blank"
-                    className="flex items-center gap-2 text-sm text-gray-300 hover:text-white transition-colors group-hover:translate-x-1"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 text-base text-gray-300 hover:text-white transition-colors group-hover:translate-x-1"
                 >
                     View Credential <ExternalLink size={14} />
                 </a>

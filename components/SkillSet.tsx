@@ -47,7 +47,7 @@ export default function SkillSet() {
         transition={{ duration: 0.8 }}
         className="w-full max-w-4xl glass-panel rounded-[2rem] p-10 md:p-16 border border-white/10 relative z-10"
       >
-        <h2 className="text-3xl md:text-4xl font-bold text-center text-white mb-16 tracking-tight uppercase">
+        <h2 className="text-4xl md:text-5xl font-bold text-center text-white mb-16 tracking-tight uppercase">
           Skill Set
         </h2>
 
@@ -65,11 +65,11 @@ export default function SkillSet() {
                   <div className="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300 border border-white/10 group-hover:border-cyan-500/50 shadow-lg">
                     {skill.icon}
                   </div>
-                  <span className="text-white font-medium text-lg tracking-wide group-hover:text-cyan-400 transition-colors">
+                  <span className="text-white font-medium text-xl tracking-wide group-hover:text-cyan-400 transition-colors">
                     {skill.name}
                   </span>
                 </div>
-                <span className="text-gray-400 text-sm font-mono">{skill.percentage}%</span>
+                <span className="text-gray-400 text-base font-mono">{skill.percentage}%</span>
               </div>
               
               <div className="w-full h-2.5 bg-white/5 rounded-full overflow-hidden border border-white/5 shadow-inner">

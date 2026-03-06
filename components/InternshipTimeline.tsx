@@ -14,12 +14,12 @@ export default function InternshipTimeline() {
             initial={{ opacity: 0, y: -50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-center mb-16"
+            className="text-center mb-20"
         >
-            <h2 className="text-4xl md:text-6xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-purple-600">
+            <h2 className="text-5xl md:text-7xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-purple-600 tracking-tighter">
                 PROFESSIONAL EXPERIENCE
             </h2>
-            <p className="text-gray-400">My journey through the tech industry.</p>
+            <p className="text-gray-400 text-lg">My journey through the tech industry.</p>
         </motion.div>
 
         <div className="relative">
@@ -59,19 +59,19 @@ export default function InternshipTimeline() {
                                     <Briefcase className="text-black" size={24} />
                                 </div>
                                 <div>
-                                    <h3 className="text-2xl font-bold text-white group-hover:text-cyan-400 transition-colors">
+                                    <h3 className="text-3xl font-bold text-white group-hover:text-cyan-400 transition-colors">
                                         {internship.company}
                                     </h3>
-                                    <p className="text-purple-400 font-medium">{internship.role}</p>
+                                    <p className="text-purple-400 font-medium text-lg">{internship.role}</p>
                                 </div>
                             </div>
 
-                            <div className={`flex items-center gap-2 text-gray-500 text-sm mb-4 ${index % 2 === 0 ? "md:justify-end" : ""}`}>
+                            <div className={`flex items-center gap-2 text-gray-500 text-base mb-4 ${index % 2 === 0 ? "md:justify-end" : ""}`}>
                                 <Calendar size={14} />
                                 <span>{internship.duration}</span>
                             </div>
 
-                            <ul className={`space-y-2 text-gray-300 mb-6 ${index % 2 === 0 ? "md:items-end" : ""}`}>
+                            <ul className={`space-y-2 text-gray-300 mb-6 text-base ${index % 2 === 0 ? "md:items-end" : ""}`}>
                                 {internship.description.map((point, i) => (
                                     <li key={i} className="flex items-start gap-2">
                                         <ChevronRight size={16} className="text-cyan-500 mt-1 flex-shrink-0" />

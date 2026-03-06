@@ -41,7 +41,7 @@ export default function Navbar() {
         }`}
       >
         <div className="container mx-auto px-4 flex justify-between items-center">
-          <Link href="#" className="text-2xl font-bold tracking-tighter">
+          <Link href="#" className="text-3xl font-bold tracking-tighter">
             <span className="text-white">RANJAN</span>
             <span className="text-cyan-400">.DEV</span>
           </Link>
@@ -52,7 +52,7 @@ export default function Navbar() {
               <Magnetic key={link.name}>
                 <Link
                   href={link.href}
-                  className="text-sm font-medium text-gray-300 hover:text-cyan-400 transition-colors uppercase tracking-widest relative group px-2 py-1 block"
+                  className="text-base font-medium text-gray-300 hover:text-cyan-400 transition-colors uppercase tracking-widest relative group px-2 py-1 block"
                 >
                   {link.name}
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-cyan-400 transition-all duration-300 group-hover:w-full" />
@@ -84,7 +84,7 @@ export default function Navbar() {
                   <Link
                     key={link.name}
                     href={link.href}
-                    className="text-2xl font-bold text-white hover:text-cyan-400 transition-colors uppercase tracking-widest"
+                    className="text-3xl font-bold text-white hover:text-cyan-400 transition-colors uppercase tracking-widest"
                     onClick={() => setIsOpen(false)}
                   >
                     {link.name}

@@ -32,7 +32,7 @@ export default function Footer() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="text-sm font-medium hover:text-white transition-colors uppercase tracking-widest"
+                className="text-base font-medium hover:text-white transition-colors uppercase tracking-widest"
               >
                 {link.name}
               </Link>
@@ -51,10 +51,10 @@ export default function Footer() {
             </a>
           </div>
 
-          <p className="text-sm">
+          <p className="text-base">
             &copy; {new Date().getFullYear()} Ranjan Baria. All rights reserved.
           </p>
-          <p className="text-xs mt-2 text-gray-500">
+          <p className="text-sm mt-2 text-gray-500">
             Designed & Built with Next.js, Three.js, and a lot of <span className="text-red-500">&hearts;</span>.
           </p>
         </motion.div>

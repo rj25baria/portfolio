@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "John Doe | Full Stack Developer",
+  title: "Ranjan Baria | Frontend Developer",
   description: "Cinematic 3D Portfolio built with Next.js, Three.js, and GSAP.",
 };
 

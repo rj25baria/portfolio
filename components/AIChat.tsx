@@ -61,8 +61,11 @@ export default function AIChat() {
     if (lowerText.includes("hello") || lowerText.includes("hi") || lowerText.includes("hey")) {
         return "Greetings. AI Assistant active. Awaiting your query.";
     }
+    if (lowerText.includes("resume") || lowerText.includes("download")) {
+        return "Resume ready for download! Ranjan's complete professional profile, experience, skills, and achievements are included. Click the button to get the PDF: /resume.pdf";
+    }
     
-    return "Query processed, but data is insufficient. However, my analysis shows John is a perfect fit for innovative engineering teams. Should I redirect you to his Contact section?";
+    return "Query processed, but data is insufficient. However, my analysis shows Ranjan is a perfect fit for innovative engineering teams. Should I redirect you to his Contact section?";
   };
 
   return (
@@ -124,13 +127,27 @@ export default function AIChat() {
                     {msg.sender === 'user' ? <User size={14} /> : <Sparkles size={14} className="text-cyan-400" />}
                   </div>
                   <div 
-                    className={`max-w-[75%] p-4 rounded-2xl text-sm leading-relaxed shadow-lg ${
+                    className={`max-w-[75%] p-4 rounded-2xl text-base leading-relaxed shadow-lg ${
                       msg.sender === 'user' 
                         ? 'bg-purple-600 text-white rounded-br-none' 
                         : 'bg-white/5 text-gray-200 rounded-bl-none border border-white/10'
                     }`}
                   >
-                    {msg.text}
+                    {msg.sender === 'ai' && msg.text.includes('/resume.pdf') ? (
+                      <div className="space-y-3">
+                        <p>{msg.text.split('/resume.pdf')[0].trim()}</p>
+                        <a 
+                          href="/resume.pdf" 
+                          download="Ranjan_Baria_Resume.pdf"
+                          className="inline-block px-4 py-2 bg-gradient-to-r from-cyan-500 to-cyan-600 hover:from-cyan-400 hover:to-cyan-500 text-white font-bold rounded-lg transition-all shadow-lg hover:shadow-[0_0_15px_rgba(0,243,255,0.4)]"
+                        >
+                          ⬇️ Download Resume PDF
+                        </a>
+                        <p>{msg.text.split('/resume.pdf')[1].trim()}</p>
+                      </div>
+                    ) : (
+                      msg.text
+                    )}
                   </div>
                 </motion.div>
               ))}
@@ -157,7 +174,7 @@ export default function AIChat() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   placeholder="Ask about my capabilities..."
-                  className="w-full bg-white/5 border border-white/10 rounded-2xl px-5 py-4 text-sm text-white focus:outline-none focus:border-cyan-500/50 focus:bg-white/10 transition-all pr-14"
+                  className="w-full bg-white/5 border border-white/10 rounded-2xl px-5 py-4 text-base text-white focus:outline-none focus:border-cyan-500/50 focus:bg-white/10 transition-all pr-14"
                 />
                 <button 
                   type="submit"
@@ -167,7 +184,7 @@ export default function AIChat() {
                   <Send size={18} />
                 </button>
               </div>
-              <p className="text-[10px] text-gray-600 text-center mt-4 uppercase tracking-[0.2em]">Quantum Encrypted Communication</p>
+              <p className="text-xs text-gray-600 text-center mt-4 uppercase tracking-[0.2em]">Quantum Encrypted Communication</p>
             </form>
           </motion.div>
         )}
